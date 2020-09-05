@@ -23,3 +23,5 @@ This wiki is still under construction, for more you can follow these links :
 - [Another chip reverse engineering conference](https://www.youtube.com/watch?v=QJyxUvMGLr0)
 - [Again, another chip reverse engineering conference](https://www.youtube.com/watch?v=7MFpXHsKO4s)
 - [Z80 reverse engineering conference](https://www.youtube.com/watch?v=aHx-XUA6f9g)
+- [A video that shows the procedure going from physical chip to annotated die image to schematic to wiki page](https://www.youtube.com/watch?v=r8Vq5NV4Ens)
+- [Reverse engineering a simple CMOS chip in video](https://www.youtube.com/watch?v=FMdYuGpPicw)
